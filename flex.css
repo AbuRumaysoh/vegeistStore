@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.flex-container {
+    border: 2px solid red;
+    display: flex;
+    height: 70vh;
+    /* justify-content: space-around; */
+    /* justify-content: space-evenly; */
+    /* justify-content: space-between; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* align-items: start; */
+    /* align-items: center; */
+    margin: 0 10px;
+    gap: 15px;
+}
+
+.box1:nth-child(1) {
+    background-color: red;
+    height: 100px;
+    width: 100px;
+    align-self: center;
+}
+
+.box1:nth-child(2) {
+    background-color: blue;
+    height: 100px;
+    width: 100px;
+    align-self: end;
+}
+
+.box1:nth-child(3) {
+    background-color: aqua;
+    height: 100px;
+    width: 100px;
+}
+
+.box1:nth-child(4) {
+    background-color: gold;
+    height: 100px;
+    width: 100px;
+    align-self: center;
+}
+
+.box1:nth-child(5) {
+    background-color: midnightblue;
+    height: 100px;
+    width: 100px;
+}
+
+/* Transform Section */
+.transformBox {
+    height: 150px;
+    width: 150px;
+}
+
+.transformBox:nth-child(1) {
+    background-color: red;
+    transition: all 1s;
+}
+
+.transformBox:nth-child(1):hover {
+    transform: translateY(100px);
+}
+
+.transformBox:nth-child(2) {
+    background-color: green;
+    transition: all 1s;
+}
+
+.transformBox:nth-child(2):hover {
+    transform: skew(20deg);
+}
+
+.transformBox:nth-child(3) {
+    background-color: brown;
+    transition: all 1s;
+}
+
+.transformBox:nth-child(3):hover {
+    transform: rotateZ(360deg);
+}
+
+.transformBox:nth-child(4) {
+    background-color: aqua;
+    transition: all 1s;
+    margin: 0 0 0 3rem;
+}
+
+.transformBox:nth-child(4):hover {
+    transform: scaleX(1.5);
+}

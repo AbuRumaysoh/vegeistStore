@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 700vh;
+}
+
+/* Fixed CSS styling */
+.navLinks {
+    background-color: green;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 2rem;
+    align-items: center;
+    height: 70px;
+    position: fixed;
+    width: 100%;
+    z-index: 500;
+}
+
+li a {
+    color: white;
+    text-decoration: none;
+}
+
+li {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+ul {
+    display: flex;
+    gap: 3rem;
+}
+
+.btn button {
+    background-color: aqua;
+    padding: 15px 28px;
+    outline: 0;
+    border: 0;
+    position: fixed;
+    right: 2rem;
+    top: 50%;
+}
+
+.btn button:hover {
+    background-color: brown;
+    color: white;
+}
+
+/* Sticky position styles */
+.sticky-position {
+    background-color: brown;
+    width: 100%;
+    position: sticky;
+    top: 20%;
+}
+
+/* Transform styling */
+.transform {
+    background-color: cornflowerblue;
+    height: 200px;
+    width: 200px;
+    margin: 0 0 0 3rem;
+    transition: background-color;
+    transition-duration: 2s;
+    transition-timing-function: ease-in-out;
+}
+
+.transform:hover {
+    background-color: brown;
+}
+
+.box1 {
+    height: 100px;
+    width: 100px;
+}
+
+.box1:nth-child(1) {
+    background-color: red;
+    margin-top: 2rem;
+}
+
+.box1:nth-child(2) {
+    background-color: blue;
+    position: relative;
+    left: 30px;
+}
+
+.box1:nth-child(3) {
+    background-color: purple;
+}
+
+.box1:nth-child(4) {
+    background-color: gold;
+}
+
+.box1:nth-child(5) {
+    background-color: midnightblue;
+}
+
+/* Relative & Absolute Styling */
+.relativeContainer {
+    background-color: midnightblue;
+    height: 50vh;
+    width: 100%;
+    margin-top: 10px;
+    position: relative;
+}
+
+.absoluteContainer:nth-child(1) {
+    background-color: pink;
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    top: 0;
+}
+
+.absoluteContainer:nth-child(2) {
+    background-color: aqua;
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    right: 0;
+}
+
+.absoluteContainer:nth-child(3) {
+    background-color: red;
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    bottom: 0;
+}
+
+/* Styling Product Card */
+.productCard {
+    background-color: wheat;
+    padding: 15px 28px;
+    max-width: 300px;
+    margin: 20px auto;
+    position: relative;
+    height: 40vh;
+}
+
+.circle {
+    height: 70px;
+    width: 70px;
+    background-color: aqua;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: -20px;
+    right: -10px;
+}
